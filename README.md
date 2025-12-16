@@ -24,4 +24,3 @@ python preset_parser.py Binaural_Organ_Device.bwpreset
 - Extracts key-value pairs from the binary format
 - Displays parsed data in a readable format
 - Supports debug mode for detailed analysis
-# ca_py_preset_parser
